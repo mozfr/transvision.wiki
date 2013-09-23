@@ -1,5 +1,5 @@
 Resources:
 
-[Json Api](JSON-API)
+[Json Api](wiki/JSON-API)
 
-[Coding standards](code)
+[Coding standards code](wiki/code)
