@@ -1,1 +1,5 @@
-Welcome to the transvision wiki!
+Resources:
+
+[Json Api](JSON-API)
+
+[Coding standards](Coding standards in this project)
