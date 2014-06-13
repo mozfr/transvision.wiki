@@ -20,12 +20,12 @@ Examples:
 
 **There are currently 6 services in our first version of the API (v1):**
 
-* entity: Return all translations for an entiry (equivalent to /string/ Json API)
-* locales: Return the list of locales for a repository
-* repositories: Return the list of repositories supported by the API
-* search: Search on repositories (equivalent to current Json API on main page for strings and entities)
-* tm: Translation memory, similar to the Amagama service
-* versions: returns the different versions of the API with their status (beta, stable, deprecated)
+* **entity**: Return all translations for an entiry (equivalent to /string/ Json API)
+* **locales**: Return the list of locales for a repository
+* **repositories**: Return the list of repositories supported by the API
+* **search**: Search on repositories (equivalent to current Json API on main page for strings and entities)
+* **tm**: Translation memory, similar to the Amagama service
+* **versions**: returns the different versions of the API with their status (beta, stable, deprecated)
 
 ## Entity search (entity)
 
@@ -70,9 +70,9 @@ http://transvision-beta.mozfr.org/api/v1/search/strings/central/en-US/fr/Add%20b
 
 There are 3 extra parameters that can be set:
 
-* case_sensitive: Makes a case sensitive search.
-* perfect_match: Return only strings that match perfectly the searched terms
-* whole_word: Return only results that have whole words marching
+* **case_sensitive**: Makes a case sensitive search.
+* **perfect_match**: Return only strings that match perfectly the searched terms
+* **whole_word**: Return only results that have whole words marching
 
 ## Translation Memory (tm)
 This service allows returning search results that are only strings and which contain a quality index based on the Levenshtein distance between the searched string for the source locales and the results. The results can be limited to a maximum number and can also be limited to a minimum quality.
@@ -82,8 +82,8 @@ Here is the syntax:
 /api/v1/tm/\<repository\>/\<source locale\>/\<target locale\>/\<search terms\>/?\<extra_parameter=integer\>
 
 List of extra parameters:
-* max_results: an integer
-* min_quality: an integer
+* **max_results**: an integer
+* **min_quality**: an integer
 
 Example:
 
