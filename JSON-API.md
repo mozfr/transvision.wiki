@@ -1,4 +1,4 @@
-# Transvision JSON API (Transvision >=3.4)
+## Transvision JSON API (Transvision >=3.4)
 
 Transvision allows external tools to retrieve data through a JSON API
 
@@ -18,7 +18,7 @@ Examples:
 * http://transvision-beta.mozfr.org/api/v1/tm/release/en-US/foobar/string/Bookmark/
 * http://transvision-beta.mozfr.org/api/v1/foobar/
 
-##There are currently 6 services in our first version of the API (v1):
+###There are currently 6 services in our first version of the API (v1):
 
 * **entity**: Return all translations for an entiry (equivalent to /string/ Json API)
 * **locales**: Return the list of locales for a repository
@@ -27,7 +27,7 @@ Examples:
 * **tm**: Translation memory, similar to the Amagama service
 * **versions**: returns the different versions of the API with their status (beta, stable, deprecated)
 
-### Entity search (entity)
+#### Entity search (entity)
 
 This service returns the tranlation of a string in a mozilla repository for which we know the entity reference in all of the languages available.
 
@@ -39,7 +39,7 @@ http://transvision-beta.mozfr.org/api/v1/entity/gaia_1_4/?id=apps/fl/pick.proper
 
 This API is mostly useful to Mozilla translation tools (/ex: Mozilla Translator) since you need to be able to build the correct unique ID for the entity which is based on its path in the Mozilla repository.
 
-### Locales available (locales)
+#### Locales available (locales)
 This service returns the list of locales available in Transvision for a repository
 
 /api/v1/locales/\<repository\>/
@@ -48,7 +48,7 @@ Example:
 
 http://transvision-beta.mozfr.org/api/v1/locales/gaia_1_4/
 
-### Repositories available (repositories)
+#### Repositories available (repositories)
 This service returns the list of repositories supported by Transvision
 
 /api/v1/repositories/
@@ -57,7 +57,7 @@ Example:
 
 http://transvision-beta.mozfr.org/api/v1/repositories/
 
-### General search (search)
+#### General search (search)
 This service performs a search on a repository and returns the list of strings matching this search with the unique identifier of the string as a key. This is the strict equivalent of the old Transvision API (before version 3.4) which allowed returning a search via the website as a JSON source by adding &json to the url. The old service is discontinued and redirected transparently to the new API.
 
 Here is the syntax:
@@ -74,7 +74,7 @@ There are 3 extra parameters that can be set:
 * **perfect_match**: Return only strings that match perfectly the searched terms
 * **whole_word**: Return only results that have whole words marching
 
-### Translation Memory (tm)
+#### Translation Memory (tm)
 This service allows returning search results that are only strings and which contain a quality index based on the Levenshtein distance between the searched string for the source locales and the results. The results can be limited to a maximum number and can also be limited to a minimum quality.
 
 Here is the syntax:
@@ -89,7 +89,7 @@ Example:
 
 http://transvision-beta.mozfr.org/api/v1/tm/release/en-US/fr/Home%20page/?max_results=3&min_quality=80
 
-### API Versions (versions)
+#### API Versions (versions)
 This API returns the status of the versions of the API with their status (beta, stable, deprecated).
 
 Here is the syntax:
