@@ -8,4 +8,4 @@ Please note that:
 * JSONP data is sent with the application/javascript Mime Type
 
 The format of a Transvision query is as such:
-api/<api version>/<service requested>/<parameter 1>/<parameter 2>/<parameter x>/?optional_parameter1=foo&optional_parameter2=bar
+api/\<api version\>/\<service requested\>/\<parameter 1\>/\<parameter 2\>/\<parameter x\>/?optional_parameter1=foo&optional_parameter2=bar
