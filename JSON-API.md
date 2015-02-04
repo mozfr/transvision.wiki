@@ -14,9 +14,9 @@ api/\<api version\>/\<service requested\>/\<parameter 1\>/\<parameter 2\>/\<para
 A malformed query generates a response with an HTTP of 400 instead of 200 and the returned Json contains information about what was incorrectly set in the query.
 
 Examples:
-* http://transvision-beta.mozfr.org/api/v10/
-* http://transvision-beta.mozfr.org/api/v1/tm/release/en-US/foobar/string/Bookmark/
-* http://transvision-beta.mozfr.org/api/v1/foobar/
+* http://transvision.mozfr.org/api/v10/
+* http://transvision.mozfr.org/api/v1/tm/release/en-US/foobar/string/Bookmark/
+* http://transvision.mozfr.org/api/v1/foobar/
 
 ###There are currently 6 services in our first version of the API (v1):
 
@@ -35,7 +35,7 @@ This service returns the tranlation of a string in a mozilla repository for whic
 
 Example:
 
-http://transvision-beta.mozfr.org/api/v1/entity/gaia_1_4/?id=apps/fl/pick.properties:no-installed-ringtones
+http://transvision.mozfr.org/api/v1/entity/gaia_1_4/?id=apps/fl/pick.properties:no-installed-ringtones
 
 This API is mostly useful to Mozilla translation tools (/ex: Mozilla Translator) since you need to be able to build the correct unique ID for the entity which is based on its path in the Mozilla repository.
 
@@ -46,7 +46,7 @@ This service returns the list of locales available in Transvision for a reposito
 
 Example:
 
-http://transvision-beta.mozfr.org/api/v1/locales/gaia_1_4/
+http://transvision.mozfr.org/api/v1/locales/gaia_1_4/
 
 #### Repositories available (repositories)
 This service returns the list of repositories supported by Transvision
@@ -55,7 +55,7 @@ This service returns the list of repositories supported by Transvision
 
 Example:
 
-http://transvision-beta.mozfr.org/api/v1/repositories/
+http://transvision.mozfr.org/api/v1/repositories/
 
 #### General search (search)
 This service performs a search on a repository and returns the list of strings matching this search with the unique identifier of the string as a key. This is the strict equivalent of the old Transvision API (before version 3.4) which allowed returning a search via the website as a JSON source by adding &json to the url. The old service is discontinued and redirected transparently to the new API.
@@ -66,7 +66,7 @@ Here is the syntax:
 
 Example:
 
-http://transvision-beta.mozfr.org/api/v1/search/strings/central/en-US/fr/Add%20bookmark/?case_sensitive=1
+http://transvision.mozfr.org/api/v1/search/strings/central/en-US/fr/Add%20bookmark/?case_sensitive=1
 
 There are 3 extra parameters that can be set:
 
@@ -87,7 +87,7 @@ List of extra parameters:
 
 Example:
 
-http://transvision-beta.mozfr.org/api/v1/tm/release/en-US/fr/Home%20page/?max_results=3&min_quality=80
+http://transvision.mozfr.org/api/v1/tm/release/en-US/fr/Home%20page/?max_results=3&min_quality=80
 
 #### API Versions (versions)
 This API returns the status of the versions of the API with their status (beta, stable, deprecated).
@@ -98,4 +98,4 @@ Here is the syntax:
 
 Example:
 
-http://transvision-beta.mozfr.org/api/v1/versions/
+http://transvision.mozfr.org/api/v1/versions/
