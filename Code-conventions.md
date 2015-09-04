@@ -1,4 +1,4 @@
-Our minimum requirement for PHP is PHP 5.4 (5.4.4 to be precise)
+Our minimum requirement for PHP is PHP 5.4 (5.4.44 to be precise)
 
 Generally speaking we try to follow the [PSR standards](https://github.com/php-fig/fig-standards/tree/master/accepted).
 
