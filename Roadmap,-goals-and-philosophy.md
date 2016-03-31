@@ -8,10 +8,10 @@ In this context, that means that any new feature or important change to Transvis
 What determines a new release is a balance between these constraints:
 
 1. Are there new features that would benefit our user base and make a difference?
-2. Are there technical changes on Mozilla repositories side that mandate a release 
+2. Are there technical changes on Mozilla repositories side that mandate a release?
 3. Are we confident that we don't have any functional regression?
 4. Are we generally happy with the quality of the code base? Is it better than what it was in the previous version?
-5. Do we currently have time to make a release and potentially have to deal with any regression we introduce.
+5. Do we currently have time to make a release and potentially have to deal with any regression we introduce?
 
 We try not to push any code that is not associated with a bug describing the issue we want to fix or the improvement we want to make, we use [GitHub issues](https://github.com/mozfr/transvision/issues) for that. At the time of writing this document, we have 23 issues opened and 286 issues fixed.
 
