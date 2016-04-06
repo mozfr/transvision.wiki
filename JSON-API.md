@@ -19,7 +19,7 @@ Examples:
 * https://transvision.mozfr.org/api/v1/tm/release/en-US/foobar/string/Bookmark/
 * https://transvision.mozfr.org/api/v1/foobar/
 
-###There are currently 7 services in our first version of the API (v1):
+###There are currently 8 services in our first version of the API (v1):
 
 * **entity**: Return all translations for an entity (equivalent to /string/ JSON API)
 * **locales**: Return the list of locales for a repository
@@ -27,6 +27,7 @@ Examples:
 * **search**: Search on repositories (equivalent to current JSON API on main page for strings and entities)
 * **suggestions**: Return string matches from both source and target languages, currently used to provide suggestions while the user types in the main searchbar.
 * **tm**: Translation memory, similar to the Amagama service
+* **Transliteration**: Transforms strings from a format to another
 * **versions**: returns the different versions of the API with their status (beta, stable, deprecated)
 
 #### Entity search (entity)
@@ -120,6 +121,21 @@ List of extra parameters:
 Example:
 
 https://transvision.mozfr.org/api/v1/tm/release/en-US/fr/Home%20page/?max_results=3&min_quality=80
+
+#### Transliteration
+The API transforms a string to a format.
+
+The syntax:
+
+/api/v1/transliterate/\<format\>/\<string\>
+
+Example:
+
+https://transvision.mozfr.org/api/v1/transliterate/serbian/Завиритe
+
+List of supported formats:
+
+* serbian. Transforms a string from Serbian cyrillic to Serbian latin.
 
 #### API Versions (versions)
 This API returns the status of the versions of the API with their status (beta, stable, deprecated).
