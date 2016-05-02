@@ -131,11 +131,11 @@ The syntax:
 
 Example:
 
-https://transvision.mozfr.org/api/v1/transliterate/serbian/Завиритe
+https://transvision.mozfr.org/api/v1/transliterate/sr-Cyrl/Завиритe
 
 List of supported formats:
 
-* serbian. Transforms a string from Serbian cyrillic to Serbian latin.
+* sr-Cyrl. Transforms a string from Serbian cyrillic to Serbian latin.
 
 #### API Versions (versions)
 This API returns the status of the versions of the API with their status (beta, stable, deprecated).
