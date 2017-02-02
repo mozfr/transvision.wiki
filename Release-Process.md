@@ -16,7 +16,7 @@ Check that we do have the tag we want listed
 
     git checkout vx.x (version number of the new release, this is a git tag)
     ./app/scripts/setup.sh
-    composer update
+    ./composer update
     ./app/scripts/glossaire.sh
     rm -f cache/*.cache
 
