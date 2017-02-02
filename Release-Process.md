@@ -18,6 +18,7 @@ Check that we do have the tag we want listed
     ./app/scripts/setup.sh
     composer update
     ./app/scripts/glossaire.sh
+    rm -f cache/*.cache
 
 
 Try not to do a release when the cron job for glossaire.sh is likely to be spawn (04:00, 10:00, 16:00, 22:00, Paris timezone, UTC+2)
