@@ -1,7 +1,7 @@
 First step is checking if there is a tracking issue open for the next release. Tracking issues will contain specific informations, such as commands to run only for the next release (deleting some files, forcing TMX creation, etc). Once we’ve checked what’s specific for this release, we can proceed with the usual process:
 
     sudo su
-    sudo - pascalc
+    su - pascalc
     cd transvision folder
     git status
 
