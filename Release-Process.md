@@ -1,3 +1,6 @@
+This document aims to document the process to deploy a new release of Transvision on the production server.
+
+
 First step is checking if there is a tracking issue open for the next release. Tracking issues will contain specific informations, such as commands to run only for the next release (deleting some files, forcing TMX creation, etc). Once we’ve checked what’s specific for this release, we can proceed with the usual process:
 
     sudo su
