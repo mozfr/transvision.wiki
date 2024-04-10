@@ -19,7 +19,7 @@ Examples:
 * https://transvision.mozfr.org/api/v1/tm/release/en-US/foobar/string/Bookmark/
 * https://transvision.mozfr.org/api/v1/foobar/
 
-###There are currently 8 services in our first version of the API (v1):
+### There are currently 8 services in our first version of the API (v1):
 
 * **entity**: Return all translations for an entity (equivalent to /string/ JSON API)
 * **locales**: Return the list of locales for a repository
