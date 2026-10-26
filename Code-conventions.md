@@ -1,4 +1,4 @@
-Our minimum requirement for PHP is PHP 5.6, our production server runs Debian 8.
+Our minimum requirement for PHP is PHP 8.4, our production server runs Debian 13.
 
 Generally speaking we try to follow the [PSR standards](https://github.com/php-fig/fig-standards/tree/master/accepted).
 
